@@ -1,0 +1,1030 @@
+Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =-874558822
+Begin Form
+    RecordSelectors = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =14595
+    DatasheetFontHeight =11
+    ItemSuffix =35
+    Right =14370
+    Bottom =13815
+    DatasheetGridlinesColor =15263976
+    RecSrcDt = Begin
+        0x3b6889c86c8de640
+    End
+    GUID = Begin
+        0xef4e989d4096e6418a0c2b41811ff4a5
+    End
+    NameMap = Begin
+        0x0acc0e5500000000000000000000000000000000000000000c00000005000000 ,
+        0x0000000000000000000000000000
+    End
+    Caption ="Activity Counts"
+    DatasheetFontName ="Aptos"
+    OnLoad ="[Event Procedure]"
+    OnError ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14790982
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14790982
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15453059
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =6440976
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =4210752
+            FontName ="Aptos"
+            AsianLineBreak =1
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ListBox
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            ForeColor =4210752
+            BorderColor =10921638
+            FontName ="Aptos"
+            GridlineColor =10921638
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =14710
+            Name ="Detail"
+            GUID = Begin
+                0x116ce500cbd7744eb7dd9646658428f0
+            End
+            AutoHeight =1
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =93
+                    Left =120
+                    Top =120
+                    Width =13780
+                    Height =420
+                    FontSize =14
+                    FontWeight =700
+                    Name ="Label0"
+                    Caption ="ACTIVITY COUNTS - CHECK-INS / CHECK-OUTS"
+                    GUID = Begin
+                        0x9b98f6c32f464749bd1841e3f97cc021
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =540
+                End
+                Begin Label
+                    OverlapFlags =87
+                    Left =120
+                    Top =540
+                    Width =13780
+                    Height =300
+                    FontSize =8
+                    Name ="lblShiftHelp"
+                    Caption ="Military HHMM. DAY = 0500-1700.  NIGHT = 1700-0500 next morning (crosses midnigh"
+                        "t)."
+                    GUID = Begin
+                        0x45106457c39aad47874ac61681b05ac8
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =540
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =840
+                End
+                Begin Label
+                    OverlapFlags =93
+                    Left =120
+                    Top =990
+                    Width =720
+                    Height =300
+                    FontWeight =700
+                    Name ="Label2"
+                    Caption ="FROM"
+                    GUID = Begin
+                        0x9103d107baad0640aa22efdc9ca808da
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =990
+                    LayoutCachedWidth =840
+                    LayoutCachedHeight =1290
+                End
+                Begin Label
+                    OverlapFlags =87
+                    Left =840
+                    Top =990
+                    Width =700
+                    Height =300
+                    Name ="Label3"
+                    Caption ="Date:"
+                    GUID = Begin
+                        0xbba8ec5a91f4374aaa5c2417d4ca1037
+                    End
+                    LayoutCachedLeft =840
+                    LayoutCachedTop =990
+                    LayoutCachedWidth =1540
+                    LayoutCachedHeight =1290
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1600
+                    Top =960
+                    Width =1900
+                    Height =330
+                    Name ="txtFromDate"
+                    Format ="mm/dd/yyyy"
+                    DefaultValue ="=Date()"
+                    GUID = Begin
+                        0x15453d86cee1d34bb2422f7e426fd700
+                    End
+
+                    LayoutCachedLeft =1600
+                    LayoutCachedTop =960
+                    LayoutCachedWidth =3500
+                    LayoutCachedHeight =1290
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =4000
+                    Top =990
+                    Width =720
+                    Height =300
+                    Name ="Label5"
+                    Caption ="Time:"
+                    GUID = Begin
+                        0x521e4ca457d3b4418660d634fb0d4268
+                    End
+                    LayoutCachedLeft =4000
+                    LayoutCachedTop =990
+                    LayoutCachedWidth =4720
+                    LayoutCachedHeight =1290
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4760
+                    Top =960
+                    Width =1000
+                    Height =330
+                    TabIndex =1
+                    Name ="txtFromTime"
+                    DefaultValue ="\"0000\""
+                    GUID = Begin
+                        0xa38e17547bd5ea419b16c869694c43a6
+                    End
+
+                    LayoutCachedLeft =4760
+                    LayoutCachedTop =960
+                    LayoutCachedWidth =5760
+                    LayoutCachedHeight =1290
+                End
+                Begin Label
+                    OverlapFlags =93
+                    Left =120
+                    Top =1440
+                    Width =720
+                    Height =300
+                    FontWeight =700
+                    Name ="Label7"
+                    Caption ="TO"
+                    GUID = Begin
+                        0xe81d30bdb2b5ed43965c416c1cc3efeb
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =1440
+                    LayoutCachedWidth =840
+                    LayoutCachedHeight =1740
+                End
+                Begin Label
+                    OverlapFlags =87
+                    Left =840
+                    Top =1440
+                    Width =700
+                    Height =300
+                    Name ="Label8"
+                    Caption ="Date:"
+                    GUID = Begin
+                        0x6c829cba886f5a4491441f57bc2fb4ec
+                    End
+                    LayoutCachedLeft =840
+                    LayoutCachedTop =1440
+                    LayoutCachedWidth =1540
+                    LayoutCachedHeight =1740
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1600
+                    Top =1410
+                    Width =1900
+                    Height =330
+                    TabIndex =2
+                    Name ="txtToDate"
+                    Format ="mm/dd/yyyy"
+                    DefaultValue ="=Date()"
+                    GUID = Begin
+                        0x1e79407c804423418159b9a14eac317a
+                    End
+
+                    LayoutCachedLeft =1600
+                    LayoutCachedTop =1410
+                    LayoutCachedWidth =3500
+                    LayoutCachedHeight =1740
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =4000
+                    Top =1440
+                    Width =720
+                    Height =300
+                    Name ="Label10"
+                    Caption ="Time:"
+                    GUID = Begin
+                        0x200b46b2931375428a5c3e116c99ba93
+                    End
+                    LayoutCachedLeft =4000
+                    LayoutCachedTop =1440
+                    LayoutCachedWidth =4720
+                    LayoutCachedHeight =1740
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4760
+                    Top =1410
+                    Width =1000
+                    Height =330
+                    TabIndex =3
+                    Name ="txtToTime"
+                    DefaultValue ="\"2359\""
+                    GUID = Begin
+                        0xd29234744278234fa5929367e3616176
+                    End
+
+                    LayoutCachedLeft =4760
+                    LayoutCachedTop =1410
+                    LayoutCachedWidth =5760
+                    LayoutCachedHeight =1740
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =120
+                    Top =1890
+                    Width =2660
+                    Height =420
+                    FontWeight =700
+                    TabIndex =4
+                    Name ="btnCount"
+                    Caption ="COUNT"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x45f2e193196c194489c8128f3a2361e5
+                    End
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =1890
+                    LayoutCachedWidth =2780
+                    LayoutCachedHeight =2310
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2900
+                    Top =1890
+                    Width =2660
+                    Height =420
+                    TabIndex =5
+                    Name ="btnDay"
+                    Caption ="DAY 0500-1700"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xcc8a547477267e44b602c80182fd570d
+                    End
+
+                    LayoutCachedLeft =2900
+                    LayoutCachedTop =1890
+                    LayoutCachedWidth =5560
+                    LayoutCachedHeight =2310
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =5680
+                    Top =1890
+                    Width =2660
+                    Height =420
+                    TabIndex =6
+                    Name ="btnNight"
+                    Caption ="NIGHT 1700-0500"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x658d8a23a89d5d4897b88d2b49e61a21
+                    End
+
+                    LayoutCachedLeft =5680
+                    LayoutCachedTop =1890
+                    LayoutCachedWidth =8340
+                    LayoutCachedHeight =2310
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =11240
+                    Top =1890
+                    Width =2660
+                    Height =420
+                    TabIndex =7
+                    Name ="btnToday"
+                    Caption ="TODAY 00-now"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x001623b3e2e43c4ba3e120bcef8e1b95
+                    End
+
+                    LayoutCachedLeft =11240
+                    LayoutCachedTop =1890
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =2310
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =2880
+                    Width =4200
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="Label16"
+                    Caption ="Check-ins / outs (total):"
+                    GUID = Begin
+                        0xa0822fcccbc74b4aa98c260156b86083
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =2880
+                    LayoutCachedWidth =4320
+                    LayoutCachedHeight =3240
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4400
+                    Top =2850
+                    Width =1500
+                    Height =420
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =8
+                    Name ="txtCheckIns"
+                    GUID = Begin
+                        0x77c1ea364a585b4fa697e82e7315f80f
+                    End
+
+                    LayoutCachedLeft =4400
+                    LayoutCachedTop =2850
+                    LayoutCachedWidth =5900
+                    LayoutCachedHeight =3270
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =6100
+                    Top =2440
+                    Width =1500
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="Label18"
+                    Caption ="OUT"
+                    GUID = Begin
+                        0x54aaca3dca5e2e43b1287b01fa37e1bd
+                    End
+                    LayoutCachedLeft =6100
+                    LayoutCachedTop =2440
+                    LayoutCachedWidth =7600
+                    LayoutCachedHeight =2800
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =6100
+                    Top =2850
+                    Width =1500
+                    Height =420
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =9
+                    Name ="txtCheckOuts"
+                    GUID = Begin
+                        0xb516d7609ba7664cb769bc421bc1b646
+                    End
+
+                    LayoutCachedLeft =6100
+                    LayoutCachedTop =2850
+                    LayoutCachedWidth =7600
+                    LayoutCachedHeight =3270
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =4800
+                    Width =13780
+                    Height =300
+                    FontWeight =700
+                    Name ="Label20"
+                    Caption ="Hour-by-hour (starts at your FROM hour, runs forward through TO - crosses midnig"
+                        "ht):"
+                    GUID = Begin
+                        0xacf40234ce8cef48a966963ece381e49
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =4800
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =5100
+                End
+                Begin ListBox
+                    RowSourceTypeInt =1
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ColumnCount =3
+                    Left =120
+                    Top =5130
+                    Width =13780
+                    Height =7750
+                    TabIndex =10
+                    Name ="lstHourly"
+                    RowSourceType ="Value List"
+                    ColumnWidths ="7000;3200;3200"
+                    GUID = Begin
+                        0xba44dc36c6f2d747867d1e24bac51ba7
+                    End
+                    HorizontalAnchor =2
+                    VerticalAnchor =2
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =5130
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =12880
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =120
+                    Top =13000
+                    Width =3355
+                    Height =480
+                    TabIndex =11
+                    Name ="btnCloseMe"
+                    Caption ="CLOSE"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xebef6f3e21f130438e01caca2ad36d1d
+                    End
+                    VerticalAnchor =1
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =13000
+                    LayoutCachedWidth =3475
+                    LayoutCachedHeight =13480
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =8460
+                    Top =1890
+                    Width =2660
+                    Height =420
+                    TabIndex =12
+                    Name ="btnSiteDay"
+                    Caption ="SITE DAY 0600-0600"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x3b102932288e51449b25f42654e50e0b
+                    End
+
+                    LayoutCachedLeft =8460
+                    LayoutCachedTop =1890
+                    LayoutCachedWidth =11120
+                    LayoutCachedHeight =2310
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =4400
+                    Top =2440
+                    Width =1500
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="lblHdrIn"
+                    Caption ="IN"
+                    GUID = Begin
+                        0x2971dc488333534e858d1326d7eafe59
+                    End
+                    LayoutCachedLeft =4400
+                    LayoutCachedTop =2440
+                    LayoutCachedWidth =5900
+                    LayoutCachedHeight =2800
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =7800
+                    Top =2440
+                    Width =2000
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="lblHdrAny"
+                    Caption ="IN or OUT"
+                    GUID = Begin
+                        0x3e67793b5676584d8078434ef181e5e4
+                    End
+                    LayoutCachedLeft =7800
+                    LayoutCachedTop =2440
+                    LayoutCachedWidth =9800
+                    LayoutCachedHeight =2800
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =3380
+                    Width =4200
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="lblRowInd"
+                    Caption ="Individuals (each counted once):"
+                    GUID = Begin
+                        0xd95db6e683c20845b95bee23298e5173
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =3380
+                    LayoutCachedWidth =4320
+                    LayoutCachedHeight =3740
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4400
+                    Top =3350
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =13
+                    Name ="txtIndIn"
+                    GUID = Begin
+                        0x7d7332ce2093bd4c8df6064b03c89131
+                    End
+
+                    LayoutCachedLeft =4400
+                    LayoutCachedTop =3350
+                    LayoutCachedWidth =5900
+                    LayoutCachedHeight =3770
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =6100
+                    Top =3350
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =14
+                    Name ="txtIndOut"
+                    GUID = Begin
+                        0x3c454acfda537945946afcddda844578
+                    End
+
+                    LayoutCachedLeft =6100
+                    LayoutCachedTop =3350
+                    LayoutCachedWidth =7600
+                    LayoutCachedHeight =3770
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =8050
+                    Top =3350
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =15
+                    Name ="txtIndAny"
+                    GUID = Begin
+                        0x59ed857b6eb83148be82fd4b99df8c7e
+                    End
+
+                    LayoutCachedLeft =8050
+                    LayoutCachedTop =3350
+                    LayoutCachedWidth =9550
+                    LayoutCachedHeight =3770
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =3880
+                    Width =4200
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="lblRowCo"
+                    Caption ="Companies (each counted once):"
+                    GUID = Begin
+                        0xc469bddcb59f0f448e0a6c9feb3d8dcc
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =3880
+                    LayoutCachedWidth =4320
+                    LayoutCachedHeight =4240
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4400
+                    Top =3850
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =16
+                    Name ="txtCoIn"
+                    GUID = Begin
+                        0xb639eef666f07b40970aac8df8111102
+                    End
+
+                    LayoutCachedLeft =4400
+                    LayoutCachedTop =3850
+                    LayoutCachedWidth =5900
+                    LayoutCachedHeight =4270
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =6100
+                    Top =3850
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =17
+                    Name ="txtCoOut"
+                    GUID = Begin
+                        0xa5d3cafaa5c864439ecc1ba2d20ab46f
+                    End
+
+                    LayoutCachedLeft =6100
+                    LayoutCachedTop =3850
+                    LayoutCachedWidth =7600
+                    LayoutCachedHeight =4270
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =8050
+                    Top =3850
+                    Width =1500
+                    Height =420
+                    ColumnOrder =0
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =18
+                    Name ="txtCoAny"
+                    GUID = Begin
+                        0x9d2ef709c21b1b4686dd2d3277b31d56
+                    End
+
+                    LayoutCachedLeft =8050
+                    LayoutCachedTop =3850
+                    LayoutCachedWidth =9550
+                    LayoutCachedHeight =4270
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =4400
+                    Width =13780
+                    Height =330
+                    FontWeight =700
+                    Name ="lblWindow"
+                    Caption ="Window:"
+                    GUID = Begin
+                        0x32aca1194fc9984fbc423d391f0afc83
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =4400
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =4730
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+' Activity Counts
+'   Window = FROM date/time  ->  TO date/time  (start inclusive, end exclusive;
+'   a TO time ending in :59 is treated as the end of that minute).
+'   Default window = the current "site day": CountDayStart (tblConfig, 0600)
+'   to the same time next morning.
+
+Private Function HHMMToTime(ByVal v As Variant) As Date
+    Dim iv As Long
+    If IsNull(v) Or Trim(v & "") = "" Then HHMMToTime = 0: Exit Function
+    If Not IsNumeric(v) Then HHMMToTime = 0: Exit Function
+    iv = CLng(val(v))
+    If iv > 2359 Then iv = 2359
+    HHMMToTime = TimeSerial(iv \ 100, iv Mod 100, 0)
+End Function
+
+Private Function lit(ByVal d As Date) As String
+    lit = "#" & Format(d, "mm\/dd\/yyyy hh:nn:ss") & "#"
+End Function
+
+Private Function InWin(ByVal fld As String, ByVal d1 As Date, ByVal d2 As Date) As String
+    InWin = "(d." & fld & " >= " & lit(d1) & " AND d." & fld & " < " & lit(d2) & ")"
+    If fld = "TimeOut" Then InWin = "(" & InWin & " AND Nz(d.TimeOutUnknown,False)=False)"
+End Function
+
+Private Function CountRange(ByVal fld As String, ByVal d1 As Date, ByVal d2 As Date) As Long
+    Dim w As String
+    w = fld & " >= " & lit(d1) & " AND " & fld & " < " & lit(d2)
+    If fld = "TimeOut" Then w = w & " AND Nz(TimeOutUnknown,False)=False"
+    CountRange = DCount("*", "tblDailyLog", w)
+End Function
+
+Private Sub Form_Error(DataErr As Integer, Response As Integer)
+    ' 2113/2279 = value doesn't fit the box (e.g. letters typed in a date box)
+    If DataErr = 2113 Or DataErr = 2279 Then
+        MsgBox "Type a date like 11/25/2026 and a time like 0600.", vbExclamation, "Check the date"
+        Response = acDataErrContinue
+    End If
+End Sub
+
+' distinct count of expr over log rows matching wh
+Private Function CountDistinct(ByVal expr As String, ByVal wh As String) As Long
+    Dim sql As String, rs As Object
+    sql = "SELECT Count(*) FROM (SELECT DISTINCT " & expr & " AS k " & _
+          "FROM tblDailyLog AS d LEFT JOIN tblAgreementLog AS a ON d.AgreementID = a.AgreementID " & _
+          "WHERE " & wh & ") AS x WHERE Len(Nz(x.k,'')) > 0"
+    Set rs = CurrentDb.OpenRecordset(sql)
+    CountDistinct = Nz(rs(0), 0)
+    rs.Close
+End Function
+
+Private Function PersonKey() As String
+    ' roster person = their AgreementID; walk-in not on roster = their name
+    PersonKey = "IIf(Nz(d.AgreementID,0)>0, 'A' & d.AgreementID, " & _
+                "'N' & Trim(Nz(d.LastName,'')) & '|' & Trim(Nz(d.FirstName,'')))"
+End Function
+
+Private Function CompanyKey() As String
+    CompanyKey = "Trim(Nz(d.Company, a.Company))"
+End Function
+
+Private Sub SetSiteDay()
+    Dim st As String, t0 As Date, base As Date
+    st = Cfg("CountDayStart", "0600")
+    t0 = HHMMToTime(st)
+    base = Date
+    If Time() < t0 Then base = Date - 1      ' before 0600 = still yesterday's site day
+    Me.txtFromDate = base:     Me.txtFromTime = st
+    Me.txtToDate = base + 1:   Me.txtToTime = st
+End Sub
+
+Private Sub DoCount()
+    On Error GoTo eh
+    Dim d1 As Date, d2 As Date, bStart As Date, bEnd As Date
+    Dim rs As String, guard As Integer, wIn As String, wOut As String
+    If Not IsDate(Me.txtFromDate) Or Not IsDate(Me.txtToDate) Then
+        MsgBox "Enter valid From/To dates.", vbExclamation: Exit Sub
+    End If
+    d1 = CDate(Me.txtFromDate) + HHMMToTime(Me.txtFromTime)
+    d2 = CDate(Me.txtToDate) + HHMMToTime(Me.txtToTime)
+    If Minute(d2) = 59 Then d2 = DateAdd("n", 1, d2)   ' 2359 = through end of day
+    If d2 <= d1 Then MsgBox "'To' must be after 'From' (for overnight, set the To date to the next morning).", vbExclamation: Exit Sub
+
+    wIn = InWin("TimeIn", d1, d2)
+    wOut = InWin("TimeOut", d1, d2)
+
+    Me.txtCheckIns = CountRange("TimeIn", d1, d2)
+    Me.txtCheckOuts = CountRange("TimeOut", d1, d2)
+    Me.txtIndIn = CountDistinct(PersonKey(), wIn)
+    Me.txtIndOut = CountDistinct(PersonKey(), wOut)
+    Me.txtCoIn = CountDistinct(CompanyKey(), wIn)
+    Me.txtCoOut = CountDistinct(CompanyKey(), wOut)
+    Me.txtCoAny = CountDistinct(CompanyKey(), "(" & wIn & " OR " & wOut & ")")
+    Me.txtIndAny = CountDistinct(PersonKey(), "(" & wIn & " OR " & wOut & ")")
+    Dim unk As Long
+    unk = DCount("*", "tblDailyLog", "Nz(TimeOutUnknown,False)=True AND TimeIn >= " & lit(d1) & " AND TimeIn < " & lit(d2))
+    Me.lblWindow.Caption = "Window: " & Format(d1, "ddd mm/dd hhnn") & "  to  " & Format(d2, "ddd mm/dd hhnn") & _
+        IIf(unk > 0, "      (+ " & unk & " sign-out(s) with UNKNOWN time - not in OUT counts)", "")
+
+    ' hourly breakdown - starts at the FROM hour, rolls forward across midnight to TO
+    rs = "HOUR;IN;OUT"
+    bStart = Int(d1) + TimeSerial(Hour(d1), 0, 0)
+    guard = 0
+    Do While DateDiff("n", bStart, d2) > 0 And guard < 240
+        bEnd = DateAdd("h", 1, bStart)
+        If bEnd > d2 Then bEnd = d2
+        rs = rs & ";" & Format(bStart, "mm\/dd ") & Format(bStart, "hhnn") & "-" & Format(DateAdd("n", -1, bEnd), "hhnn") & _
+             ";" & CountRange("TimeIn", IIf(bStart < d1, d1, bStart), bEnd) & ";" & CountRange("TimeOut", IIf(bStart < d1, d1, bStart), bEnd)
+        bStart = DateAdd("h", 1, bStart)
+        guard = guard + 1
+    Loop
+    Me.lstHourly.RowSource = rs
+    Exit Sub
+eh:
+    MsgBox "Count error: " & Err.Description, vbExclamation
+End Sub
+
+Private Sub btnCount_Click()
+    DoCount
+End Sub
+
+Private Sub btnSiteDay_Click()
+    SetSiteDay
+    DoCount
+End Sub
+
+Private Sub btnDay_Click()
+    If Not IsDate(Me.txtFromDate) Then Me.txtFromDate = Date
+    Me.txtFromTime = Cfg("ShiftDayStart", "0500")
+    Me.txtToDate = CDate(Me.txtFromDate)
+    Me.txtToTime = Cfg("ShiftDayEnd", "1700")
+    DoCount
+End Sub
+
+Private Sub btnNight_Click()
+    If Not IsDate(Me.txtFromDate) Then Me.txtFromDate = Date
+    Me.txtFromTime = Cfg("ShiftNightStart", "1700")
+    Me.txtToDate = CDate(Me.txtFromDate) + 1
+    Me.txtToTime = Cfg("ShiftNightEnd", "0500")
+    DoCount
+End Sub
+
+Private Sub btnToday_Click()
+    Me.txtFromDate = Date: Me.txtFromTime = "0000"
+    Me.txtToDate = Date:   Me.txtToTime = Format(Now(), "hhnn")
+    DoCount
+End Sub
+
+Private Sub Form_Load()
+    Dim st As String
+    Me.lstHourly.ColumnHeads = False
+    st = Cfg("CountDayStart", "0600")
+    Me.btnDay.Caption = "DAY " & Cfg("ShiftDayStart", "0500") & "-" & Cfg("ShiftDayEnd", "1700")
+    Me.btnNight.Caption = "NIGHT " & Cfg("ShiftNightStart", "1700") & "-" & Cfg("ShiftNightEnd", "0500")
+    Me.btnSiteDay.Caption = "SITE DAY " & st & "-" & st
+    Me.lblShiftHelp.Caption = "Military HHMM. SITE DAY = " & st & " to " & st & " next morning (default).  DAY = " & _
+        Cfg("ShiftDayStart", "0500") & "-" & Cfg("ShiftDayEnd", "1700") & ".  NIGHT = " & Cfg("ShiftNightStart", "1700") & "-" & _
+        Cfg("ShiftNightEnd", "0500") & ".  Change any date/time and press COUNT."
+    SetSiteDay
+    DoCount
+End Sub
+
+Private Sub btnCloseMe_Click()
+    DoCmd.Close acForm, Me.Name
+End Sub

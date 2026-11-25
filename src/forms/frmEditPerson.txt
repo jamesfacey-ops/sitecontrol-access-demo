@@ -1,0 +1,672 @@
+Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =1882019220
+Begin Form
+    PopUp = NotDefault
+    Modal = NotDefault
+    RecordSelectors = NotDefault
+    ShortcutMenu = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =13500
+    DatasheetFontHeight =11
+    ItemSuffix =20
+    Left =14415
+    Top =1320
+    Right =28530
+    Bottom =14880
+    DatasheetGridlinesColor =15263976
+    RecSrcDt = Begin
+        0xd3e54414308ee640
+    End
+    GUID = Begin
+        0x5ee2c830ab2ed249a8bea32a15f49e13
+    End
+    NameMap = Begin
+        0x0acc0e55000000003e36a3a5d39434408070a18c2f3349de000000008d37bd54 ,
+        0x7b95e6400000000000000000740062006c00410067007200650065006d006500 ,
+        0x6e0074004c006f00670000000000000081ab0e1e4a6f4049abdbfc9be8ce5fbd ,
+        0x070000003e36a3a5d39434408070a18c2f3349de4c006100730074004e006100 ,
+        0x6d006500000000000000dd1db6e5fa82e641829ad8e47990bf34070000003e36 ,
+        0xa3a5d39434408070a18c2f3349de460069007200730074004e0061006d006500 ,
+        0x000000000000e8c989afa214a843b1e9f2c6b87373f6070000003e36a3a5d394 ,
+        0x34408070a18c2f3349de50006f0073006900740069006f006e00000000000000 ,
+        0x2335bc22fa24034183b758159220441b070000003e36a3a5d39434408070a18c ,
+        0x2f3349de500068006f006e0065004e0075006d00620065007200000000000000 ,
+        0xac50421e87313641849954af3c56548d070000003e36a3a5d39434408070a18c ,
+        0x2f3349de44006100740065005300690067006e00650064000000000000004fcb ,
+        0x0e7db7f63f49b1f6d950dfc4ad33070000003e36a3a5d39434408070a18c2f33 ,
+        0x49de5300690074006500530075007000650072007600690073006f0072000000 ,
+        0x000000000b6063ca0d502f4c9645a30487a2ed66070000003e36a3a5d3943440 ,
+        0x8070a18c2f3349de4e006f00740065007300000000000000c797865e9b961144 ,
+        0xb889bea4868676be070000003e36a3a5d39434408070a18c2f3349de43006f00 ,
+        0x6d00700061006e007900000000000000d800b267f5891947bc43efb672266304 ,
+        0x00000000d66676e07795e6400000000000000000740062006c0043006f006d00 ,
+        0x700061006e00790000000000000040c443f34072b647bf27ff0b1bd04f630700 ,
+        0x0000d800b267f5891947bc43efb67226630443006f006d00700061006e007900 ,
+        0x4e0061006d0065000000000000006d303e6440291e47b37037e0f8a882a10700 ,
+        0x0000d800b267f5891947bc43efb6722663044100630074006900760065000000 ,
+        0x00000000848c0350323ce846a8ad4ef367537019070000003e36a3a5d3943440 ,
+        0x8070a18c2f3349de57006f0072006b00670072006f0075007000490044000000 ,
+        0x000000008c73bd4b2911da4c95cfe745ba84cd4800000000d66676e07795e640 ,
+        0x0000000000000000740062006c0057006f0072006b00670072006f0075007000 ,
+        0x000000000000495ee6ec8758314ead4129f2b18a6bd1070000008c73bd4b2911 ,
+        0xda4c95cfe745ba84cd4857006f0072006b00670072006f007500700049004400 ,
+        0x0000000000001f1d2061c8c3f74ba92151db86fc2098070000008c73bd4b2911 ,
+        0xda4c95cfe745ba84cd4857006f0072006b00670072006f00750070004e006100 ,
+        0x6d006500000000000000f8fe3d0a0493cb44af8d147025c236df070000008c73 ,
+        0xbd4b2911da4c95cfe745ba84cd4843006f006d00700061006e00790049004400 ,
+        0x000000000000000000000000000000000000000000000c000000050000000000 ,
+        0x000000000000000000000000
+    End
+    RecordSource ="tblAgreementLog"
+    Caption ="Edit Person (Roster)"
+    OnCurrent ="[Event Procedure]"
+    BeforeUpdate ="[Event Procedure]"
+    DatasheetFontName ="Aptos"
+    OnLoad ="[Event Procedure]"
+    OnError ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14790982
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14790982
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15453059
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =6440976
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =4210752
+            FontName ="Aptos"
+            AsianLineBreak =1
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =2102279
+            FontName ="Aptos"
+            GridlineColor =10921638
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =6800
+            Name ="Detail"
+            GUID = Begin
+                0x904d20aa890f684a9aa95ee2ff171e01
+            End
+            AutoHeight =1
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =330
+                    Width =2000
+                    Height =330
+                    Name ="lbl_LastName"
+                    Caption ="Last Name:"
+                    GUID = Begin
+                        0x14bfca3c085efd4abbd5814bd9625103
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =330
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =660
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =300
+                    Width =10860
+                    Height =360
+                    Name ="LastName"
+                    ControlSource ="LastName"
+                    GUID = Begin
+                        0x8647f3210a9ced44a49e6d82712a2334
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =300
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =660
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =930
+                    Width =2000
+                    Height =330
+                    Name ="lbl_FirstName"
+                    Caption ="First Name:"
+                    GUID = Begin
+                        0x3aa4076803496249b9ffc4454acac177
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =930
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =1260
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =900
+                    Width =10860
+                    Height =360
+                    TabIndex =2
+                    Name ="FirstName"
+                    ControlSource ="FirstName"
+                    GUID = Begin
+                        0x46bd53a14ebd194f8f887dcbf5b82464
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =900
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =1260
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =1530
+                    Width =2000
+                    Height =330
+                    Name ="lbl_Company"
+                    Caption ="Company:"
+                    GUID = Begin
+                        0x915a417881ec1e4da9537cad5ffecf7a
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =1530
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =1860
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =2130
+                    Width =2000
+                    Height =330
+                    Name ="lbl_Position"
+                    Caption ="Position:"
+                    GUID = Begin
+                        0xc2daeed89f02bb499c2dcdf86efd088c
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =2130
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =2460
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =2100
+                    Width =10860
+                    Height =360
+                    TabIndex =3
+                    Name ="Position"
+                    ControlSource ="Position"
+                    GUID = Begin
+                        0xe358024d3f6a7d4d9202731684f648e8
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =2100
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =2460
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =2730
+                    Width =2000
+                    Height =330
+                    Name ="lbl_PhoneNumber"
+                    Caption ="Phone:"
+                    GUID = Begin
+                        0x94adb345476a2045a384bd9c17317f89
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =2730
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =3060
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =2700
+                    Width =10860
+                    Height =360
+                    TabIndex =4
+                    Name ="PhoneNumber"
+                    ControlSource ="PhoneNumber"
+                    GUID = Begin
+                        0xf6b934cac1ed6540a34bf77601fb0981
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =2700
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =3060
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =3330
+                    Width =2000
+                    Height =330
+                    Name ="lbl_DateSigned"
+                    Caption ="Date Signed:"
+                    GUID = Begin
+                        0x4f564084c9abc247bf00d4556ffe4183
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =3330
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =3660
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =3300
+                    Width =10860
+                    Height =360
+                    TabIndex =5
+                    Name ="DateSigned"
+                    ControlSource ="DateSigned"
+                    GUID = Begin
+                        0xb003f2cf89480e4a87eef1b12d72d007
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =3300
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =3660
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =3930
+                    Width =2000
+                    Height =330
+                    Name ="lbl_SiteSupervisor"
+                    Caption ="Site Supervisor:"
+                    GUID = Begin
+                        0xd0bb2856183cd643b470dc818fed2e59
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =3930
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =4260
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =3900
+                    Width =10860
+                    Height =360
+                    TabIndex =6
+                    Name ="SiteSupervisor"
+                    ControlSource ="SiteSupervisor"
+                    GUID = Begin
+                        0xccc1e5bcb8b3fa4a8b9b56e85fe5810e
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =3900
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =4260
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =4530
+                    Width =2000
+                    Height =330
+                    Name ="lbl_Notes"
+                    Caption ="Notes:"
+                    GUID = Begin
+                        0xe8c9d135cb5f6745a694e5b84df5ab0a
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =4530
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =4860
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =4500
+                    Width =10860
+                    Height =360
+                    TabIndex =7
+                    Name ="Notes"
+                    ControlSource ="Notes"
+                    GUID = Begin
+                        0x70293b13d0cafe4caf172929ee1ad11d
+                    End
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =4500
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =4860
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =5900
+                    Width =6450
+                    Height =600
+                    TabIndex =8
+                    Name ="btnSaveClose"
+                    Caption ="SAVE && CLOSE"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x38f5c50424bfe34485c067ab31584bca
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =5900
+                    LayoutCachedWidth =6690
+                    LayoutCachedHeight =6500
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =6810
+                    Top =5900
+                    Width =6450
+                    Height =600
+                    TabIndex =9
+                    Name ="btnCancel"
+                    Caption ="CANCEL"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x883b49784d2a814a964bff9886cf7a83
+                    End
+
+                    LayoutCachedLeft =6810
+                    LayoutCachedTop =5900
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =6500
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2400
+                    Top =1500
+                    Width =10860
+                    Height =360
+                    TabIndex =1
+                    ForeColor =4210752
+                    ColumnInfo ="\"\";\"\";\"10\";\"120\""
+                    GUID = Begin
+                        0x1b1ae24d0d124148a52f7fe78897d1fd
+                    End
+                    Name ="Company"
+                    ControlSource ="Company"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT CompanyName FROM tblCompany WHERE Active=True ORDER BY CompanyName; "
+                    AfterUpdate ="[Event Procedure]"
+                    OnNotInList ="[Event Procedure]"
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =1500
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =1860
+                    ForeThemeColorIndex =0
+                    ForeTint =75.0
+                    ForeShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =5130
+                    Width =2000
+                    Height =330
+                    Name ="lblWorkgroup"
+                    Caption ="Workgroup:"
+                    GUID = Begin
+                        0xddcc3ac10a2d954b9cefc64aa06950e8
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =5130
+                    LayoutCachedWidth =2240
+                    LayoutCachedHeight =5460
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    Left =2400
+                    Top =5100
+                    Width =10860
+                    Height =360
+                    TabIndex =10
+                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"120\""
+                    GUID = Begin
+                        0x9868a16292a4384990be321ae7392ed2
+                    End
+                    Name ="cboWorkgroup"
+                    ControlSource ="WorkgroupID"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT WorkgroupID, WorkgroupName FROM tblWorkgroup WHERE CompanyID=0; "
+                    ColumnWidths ="0;10500"
+                    OnNotInList ="[Event Procedure]"
+
+                    LayoutCachedLeft =2400
+                    LayoutCachedTop =5100
+                    LayoutCachedWidth =13260
+                    LayoutCachedHeight =5460
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+
+Option Explicit
+Private mSaveOK As Boolean
+Private Sub Company_AfterUpdate()
+    SyncCompanyPick Me
+End Sub
+
+Private Sub Company_NotInList(NewData As String, Response As Integer)
+    Dim ok As Boolean
+    ok = (MsgBox("Add """ & NewData & """ as a NEW company?" & vbCrLf & vbCrLf & _
+        "Choose No to go back and pick the existing one (check the spelling first).", _
+        vbYesNo + vbQuestion, "New company") = vbYes)
+    Response = CompanyNotInListCore(NewData, ok)
+    If Not ok Then Me!Company.Undo
+End Sub
+
+Private Sub cboWorkgroup_NotInList(NewData As String, Response As Integer)
+    Dim ok As Boolean
+    If Nz(Me!CompanyID, 0) = 0 Then
+        MsgBox "Pick the company first - workgroups belong to a company.", vbExclamation, "No company selected"
+        Response = acDataErrContinue
+        Me.cboWorkgroup.Undo
+        Exit Sub
+    End If
+    ok = (MsgBox("Add """ & NewData & """ as a new workgroup of " & Nz(Me!Company, "this company") & "?", _
+        vbYesNo + vbQuestion, "New workgroup") = vbYes)
+    Response = WorkgroupNotInListCore(Me!CompanyID, NewData, ok)
+    If Not ok Then Me.cboWorkgroup.Undo
+End Sub
+Private Sub btnSaveClose_Click()
+    On Error GoTo eh
+    If Len(Trim(Nz(Me!LastName, ""))) = 0 Then
+        MsgBox "Please type a last name before saving.", vbExclamation
+        Me!LastName.SetFocus
+        Exit Sub
+    End If
+    mSaveOK = True
+    On Error Resume Next
+    If Me.Dirty Then Me.Dirty = False
+    If Me.Dirty Then mSaveOK = False: On Error GoTo 0: Exit Sub
+    On Error GoTo 0
+    DoCmd.Close acForm, Me.Name
+    Exit Sub
+eh:
+    mSaveOK = False
+    MsgBox "Could not save: " & Err.Description, vbExclamation
+End Sub
+Private Sub btnCancel_Click()
+    On Error Resume Next
+    mSaveOK = False
+    Me.Undo
+    DoCmd.Close acForm, Me.Name, acSaveNo
+End Sub
+
+Private Sub Form_Error(DataErr As Integer, Response As Integer)
+    ' 2169 = "You can't save this record at this time" (closed with X and chose not to save)
+    If DataErr = 2169 Then Response = acDataErrContinue
+End Sub
+Private Sub Form_Load()
+    mSaveOK = False
+    If Me.RecordsetClone.RecordCount = 0 Then
+        MsgBox "That person is no longer available.", vbInformation, "Not found"
+        DoCmd.Close acForm, Me.Name
+        Exit Sub
+    End If
+    Me.Caption = "Edit Person: " & Trim(Nz(Me!FirstName, "") & " " & Nz(Me!LastName, ""))
+End Sub
+
+Private Sub Form_Current()
+    On Error Resume Next
+    Me.Caption = "Edit Person: " & Trim(Nz(Me!FirstName, "") & " " & Nz(Me!LastName, ""))
+    Me.cboWorkgroup.RowSource = WorkgroupRowSourceFor(Me!CompanyID)
+End Sub
+
+Private Sub Form_BeforeUpdate(Cancel As Integer)
+    If Not mSaveOK Then
+        ' Window closed with X (or record left) without pressing a button
+        If MsgBox("Save your changes?", vbYesNo + vbQuestion, "Save changes?") = vbNo Then
+            Cancel = True
+            Me.Undo
+            Exit Sub
+        End If
+    End If
+    mSaveOK = False
+    If Len(Trim(Nz(Me!LastName, ""))) = 0 Then
+        MsgBox "Please type a last name before saving.", vbExclamation
+        Cancel = True
+        Exit Sub
+    End If
+End Sub

@@ -1,0 +1,11 @@
+Version =196611
+PublishOption =1
+ColumnsShown =8
+Begin
+    Action ="OpenReport"
+    Argument ="rptMuster"
+    Argument ="2"
+    Argument =""
+    Argument =""
+    Argument ="0"
+End

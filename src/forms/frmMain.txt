@@ -1,0 +1,323 @@
+Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =1951275202
+Begin Form
+    RecordSelectors = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =14020
+    DatasheetFontHeight =11
+    ItemSuffix =9
+    Right =25245
+    Bottom =12000
+    DatasheetGridlinesColor =15263976
+    RecSrcDt = Begin
+        0x0614af60508de640
+    End
+    GUID = Begin
+        0x0b3ce4e22cfbbe459a3c44f384399bf1
+    End
+    NameMap = Begin
+        0x0acc0e5500000000000000000000000000000000000000000c00000005000000 ,
+        0x0000000000000000000000000000
+    End
+    Caption ="Site Control DEMO"
+    DatasheetFontName ="Aptos"
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14790982
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14790982
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15453059
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =6440976
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin Section
+            Height =13600
+            Name ="Detail"
+            GUID = Begin
+                0x73e44ec82a32284da17cc23017d9c41e
+            End
+            AutoHeight =1
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =240
+                    Top =240
+                    Width =13540
+                    Height =600
+                    FontSize =16
+                    FontWeight =700
+                    Name ="Label0"
+                    Caption ="SITE CONTROL DEMO"
+                    GUID = Begin
+                        0x4836e7256ce7a740aaaef3f285aee5ab
+                    End
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =240
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =840
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =1200
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    Name ="Command1"
+                    Caption ="SIGN IN / OUT (GATE LOG)"
+                    OnClick ="mcrSignIn"
+                    GUID = Begin
+                        0xc0a1d1323bfd2c49a697fa3a8282e690
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =1200
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =2400
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =2700
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =1
+                    Name ="Command2"
+                    Caption ="SEARCH LOG"
+                    OnClick ="mcrSearch"
+                    GUID = Begin
+                        0x2563e526795d2d47ae127cd0db1f7d84
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =2700
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =3900
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =5700
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =3
+                    Name ="Command3"
+                    Caption ="PRINT MUSTER"
+                    OnClick ="mcrPrintMuster"
+                    GUID = Begin
+                        0x48d3d01706f98c46941c6d6f04715d7c
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =5700
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =6900
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =7200
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =4
+                    Name ="Command4"
+                    Caption ="ACTIVITY COUNTS (IN / OUT)"
+                    OnClick ="mcrActivity"
+                    GUID = Begin
+                        0xf5266bd2ae40e144a31ca3ae46492d7f
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =7200
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =8400
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =10800
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =6
+                    Name ="Command5"
+                    Caption ="SAVE TO SHAREPOINT (BACKUP)"
+                    OnClick ="mcrBackupSharePoint"
+                    ControlTipText ="Copies this database to the SharePoint backup library, named with today's date"
+                    GUID = Begin
+                        0xf257fef0a587354dbb471eb154b3bc9f
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =10800
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =12000
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =8700
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =5
+                    Name ="cmdSignOutSheet"
+                    Caption ="SIGN OUT (BACKUP SCREEN)"
+                    OnClick ="mcrSignOutSheet"
+                    GUID = Begin
+                        0x89ef3f4cc175b441994703163855a83f
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =8700
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =9900
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =240
+                    Top =4200
+                    Width =13540
+                    Height =1200
+                    FontSize =16
+                    TabIndex =2
+                    Name ="cmdOrientation"
+                    Caption ="ORIENTATION ROSTER"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x2f565906581c27458399ce01c396c394
+                    End
+
+                    LayoutCachedLeft =240
+                    LayoutCachedTop =4200
+                    LayoutCachedWidth =13780
+                    LayoutCachedHeight =5400
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+
+Private Sub Form_Load()
+    ' Title + banner come from tblConfig; also refresh the AppTitle DB
+    ' property so the window chrome follows config at every open.
+    Dim t As String
+    t = Cfg("AppTitle", "Site Control DEMO")
+    Me.Caption = t
+    Me.Label0.Caption = UCase$(t)
+    On Error Resume Next
+    CurrentDb.Properties("AppTitle") = t
+    Application.RefreshTitleBar
+End Sub
+
+Private Sub cmdOrientation_Click()
+    DoCmd.OpenForm "frmOrientation"
+End Sub

@@ -1,0 +1,529 @@
+Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =-249570892
+Begin Form
+    RecordSelectors = NotDefault
+    ShortcutMenu = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =14020
+    DatasheetFontHeight =11
+    ItemSuffix =31
+    Right =14115
+    Bottom =13560
+    DatasheetGridlinesColor =15263976
+    RecSrcDt = Begin
+        0x379aac60508de640
+    End
+    GUID = Begin
+        0xad816b4f38ae7a40b3b225509f03b6fa
+    End
+    NameMap = Begin
+        0x0acc0e5500000000000000000000000000000000000000000c00000005000000 ,
+        0x0000000000000000000000000000
+    End
+    Caption ="Sign Out (backup screen)"
+    DatasheetFontName ="Aptos"
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Aptos"
+            GridlineColor =10921638
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14790982
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14790982
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15453059
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =6440976
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =10921638
+            GridlineColor =10921638
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =4210752
+            FontName ="Aptos"
+            AsianLineBreak =1
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ListBox
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            ForeColor =4210752
+            BorderColor =10921638
+            FontName ="Aptos"
+            GridlineColor =10921638
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =2102279
+            FontName ="Aptos"
+            GridlineColor =10921638
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =13600
+            Name ="Detail"
+            GUID = Begin
+                0x46d8a9b27923a449a6c8dc081fd095c0
+            End
+            AutoHeight =1
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =100
+                    Width =9000
+                    Height =380
+                    FontSize =14
+                    FontWeight =700
+                    Name ="Label0"
+                    Caption ="SIGN OUT - BACKUP SCREEN"
+                    GUID = Begin
+                        0x7ff17de48a44024fb9e6de6d222fbce1
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =100
+                    LayoutCachedWidth =9120
+                    LayoutCachedHeight =480
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =120
+                    Top =590
+                    Width =1700
+                    Height =300
+                    Name ="Label1"
+                    Caption ="Sign-out time:"
+                    GUID = Begin
+                        0x10f3608604346c44b03d2fe7171a47ce
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =590
+                    LayoutCachedWidth =1820
+                    LayoutCachedHeight =890
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1900
+                    Top =560
+                    Width =1500
+                    Height =420
+                    FontSize =14
+                    Name ="txtOutTime"
+                    BeforeUpdate ="[Event Procedure]"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xaac37c112d5ef24683239544750774b7
+                    End
+
+                    LayoutCachedLeft =1900
+                    LayoutCachedTop =560
+                    LayoutCachedWidth =3400
+                    LayoutCachedHeight =980
+                End
+                Begin Label
+                    OverlapFlags =93
+                    Left =6900
+                    Top =590
+                    Width =1600
+                    Height =300
+                    Name ="Label3"
+                    Caption ="Find last name:"
+                    GUID = Begin
+                        0x1c746b7d736d4744ac510e7e484a6394
+                    End
+                    LayoutCachedLeft =6900
+                    LayoutCachedTop =590
+                    LayoutCachedWidth =8500
+                    LayoutCachedHeight =890
+                End
+                Begin TextBox
+                    OverlapFlags =87
+                    IMESentenceMode =3
+                    Left =8500
+                    Top =560
+                    Width =5400
+                    Height =330
+                    TabIndex =1
+                    Name ="txtFind"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x485aa03e1c41da45aa27182a38ea9985
+                    End
+
+                    LayoutCachedLeft =8500
+                    LayoutCachedTop =560
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =890
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =120
+                    Top =1150
+                    Width =5000
+                    Height =520
+                    FontWeight =700
+                    TabIndex =2
+                    Name ="btnOut"
+                    Caption ="SIGN OUT SELECTED"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x4a76e59fc3c57248aea83e158102b878
+                    End
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =1150
+                    LayoutCachedWidth =5120
+                    LayoutCachedHeight =1670
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =5240
+                    Top =1150
+                    Width =2400
+                    Height =520
+                    TabIndex =3
+                    Name ="btnRefresh"
+                    Caption ="REFRESH"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xac757c60ff9afd4ca23940ddb21dfee2
+                    End
+
+                    LayoutCachedLeft =5240
+                    LayoutCachedTop =1150
+                    LayoutCachedWidth =7640
+                    LayoutCachedHeight =1670
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =7760
+                    Top =1150
+                    Width =2400
+                    Height =520
+                    TabIndex =4
+                    Name ="btnClose"
+                    Caption ="CLOSE"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x0dfecb9d3c26ea4baeaff12e4ecfec36
+                    End
+
+                    LayoutCachedLeft =7760
+                    LayoutCachedTop =1150
+                    LayoutCachedWidth =10160
+                    LayoutCachedHeight =1670
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =10400
+                    Top =1250
+                    Width =3500
+                    Height =330
+                    FontWeight =700
+                    TabIndex =5
+                    Name ="lblCount"
+                    GUID = Begin
+                        0xd7caa84b6e85a04c806f576210a04cd1
+                    End
+
+                    LayoutCachedLeft =10400
+                    LayoutCachedTop =1250
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =1580
+                End
+                Begin ListBox
+                    ColumnHeads = NotDefault
+                    OverlapFlags =85
+                    MultiSelect =1
+                    IMESentenceMode =3
+                    ColumnCount =6
+                    Left =120
+                    Top =1850
+                    Width =13780
+                    Height =11630
+                    TabIndex =6
+                    Name ="lstResults"
+                    RowSourceType ="Table/Query"
+                    ColumnWidths ="0;2900;2400;4300;1800;2300"
+                    OnMouseDown ="[Event Procedure]"
+                    GUID = Begin
+                        0x21b20fcc5160d2469f7e2cd4b568cb6c
+                    End
+                    HorizontalAnchor =2
+                    VerticalAnchor =2
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =1850
+                    LayoutCachedWidth =13900
+                    LayoutCachedHeight =13480
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =3600
+                    Top =560
+                    Width =2200
+                    Height =420
+                    TabIndex =7
+                    Name ="btnNow"
+                    Caption ="TIME = NOW"
+                    OnClick ="[Event Procedure]"
+                    ControlTipText ="Open the selected result to fix name, company, times (or double-click a row)"
+                    GUID = Begin
+                        0xe5020ebb09f24b4cbdbdf27e58f24621
+                    End
+
+                    LayoutCachedLeft =3600
+                    LayoutCachedTop =560
+                    LayoutCachedWidth =5800
+                    LayoutCachedHeight =980
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+' Backup sign-out screen (replaces the raw qryCheckOut datasheet).
+' Pick one or more people, type ONE sign-out time (0600, 6am, 17:30 ...), press SIGN OUT.
+' Each visit's out time is placed on its sign-in day, rolling to the next day if earlier
+' than the sign-in (overnight). No rows can be added or deleted from here.
+
+Private Sub LoadList()
+    Dim w As String, v As String
+    v = Trim(Nz(Me.txtFind, ""))
+    w = "WHERE d.TimeOut Is Null"
+    If Len(v) > 0 Then w = w & " AND Nz(d.LastName,a.LastName) LIKE '*" & Replace(Replace(v, "'", "''"), "*", "[*]") & "*'"
+    Me.lstResults.RowSource = "SELECT d.LogID, Nz(d.LastName,a.LastName) AS [Last Name], Nz(d.FirstName,a.FirstName) AS [First Name], " & _
+        "Nz(d.Company,a.Company) AS Company, Format(d.TimeIn,'hhnn') AS [Time In], Format(d.TimeIn,'mm/dd/yyyy') AS [Date In] " & _
+        "FROM tblDailyLog AS d LEFT JOIN tblAgreementLog AS a ON d.AgreementID = a.AgreementID " & w & _
+        " ORDER BY Nz(d.LastName,a.LastName), Nz(d.FirstName,a.FirstName);"
+    ListSortReapply Me.lstResults
+    Me.lstResults.Requery
+    Me.lblCount = DCount("*", "tblDailyLog", "TimeOut Is Null") & " on site"
+End Sub
+
+Private Sub Form_Load()
+    Me.txtOutTime = Format(Now(), "hhnn")
+    LoadList
+End Sub
+
+Private Sub txtFind_AfterUpdate()
+    LoadList
+End Sub
+
+Private Sub btnNow_Click()
+    Me.txtOutTime = Format(Now(), "hhnn")
+End Sub
+
+Private Sub btnRefresh_Click()
+    Me.txtFind = Null
+    LoadList
+End Sub
+
+Private Sub btnClose_Click()
+    DoCmd.Close acForm, Me.Name
+End Sub
+
+Private Sub txtOutTime_BeforeUpdate(Cancel As Integer)
+    Dim s As String
+    s = Trim(Nz(Me.txtOutTime.Text, ""))
+    If s = "" Or s = "?" Then Exit Sub
+    If MilOf(s) < 0 Then
+        MsgBox "Type the sign-out time like 1730, 5pm or 17:30 (or ? if unknown).", vbExclamation, "Check the time"
+        Cancel = True
+    End If
+End Sub
+
+Private Sub txtOutTime_AfterUpdate()
+    Dim s As String
+    s = Trim(Nz(Me.txtOutTime, ""))
+    If s <> "" And s <> "?" Then Me.txtOutTime = MilToStr(MilOf(s))
+End Sub
+
+Private Sub btnOut_Click()
+    On Error GoTo eh
+    Dim v As Variant, id As Long, n As Long, t As String, mil As Long
+    Dim tinV As Variant, outDt As Date, names As String, unknown As Boolean
+    If Me.lstResults.ItemsSelected.Count = 0 Then
+        MsgBox "Click one or more people in the list first.", vbExclamation
+        Exit Sub
+    End If
+    t = Trim(Nz(Me.txtOutTime, ""))
+    unknown = (t = "?")
+    If Not unknown Then
+        mil = MilOf(t)
+        If mil < 0 Then MsgBox "Enter a sign-out time first (e.g. 1730, 5pm), or ? if unknown.", vbExclamation: Me.txtOutTime.SetFocus: Exit Sub
+    End If
+    For Each v In Me.lstResults.ItemsSelected
+        n = n + 1
+        If n <= 8 Then names = names & vbCrLf & "  - " & Me.lstResults.Column(2, v) & " " & Me.lstResults.Column(1, v)
+    Next v
+    If n > 8 Then names = names & vbCrLf & "  ... and " & (n - 8) & " more"
+    If MsgBox("Sign OUT " & n & " person(s) at " & IIf(unknown, "an UNKNOWN time", MilToStr(mil)) & "?" & names, _
+        vbYesNo + vbQuestion, "Confirm sign-out") = vbNo Then Exit Sub
+    For Each v In Me.lstResults.ItemsSelected
+        id = CLng(Me.lstResults.Column(0, v))
+        tinV = DLookup("TimeIn", "tblDailyLog", "LogID=" & id & " AND TimeOut Is Null")
+        If Not IsNull(tinV) Then
+            If unknown Then
+                CurrentDb.Execute "UPDATE tblDailyLog SET TimeOut=#" & Format(DateValue(tinV), "mm\/dd\/yyyy") & "#, SignOutDate=#" & _
+                    Format(DateValue(tinV), "mm\/dd\/yyyy") & "#, TimeOutUnknown=True WHERE LogID=" & id, dbFailOnError
+            Else
+                outDt = DateValue(tinV) + TimeSerial(mil \ 100, mil Mod 100, 0)
+                If outDt < tinV Then outDt = outDt + 1   ' crossed midnight
+                CurrentDb.Execute "UPDATE tblDailyLog SET TimeOut=#" & Format(outDt, "mm\/dd\/yyyy hh:nn:ss") & "#, SignOutDate=#" & _
+                    Format(DateValue(outDt), "mm\/dd\/yyyy") & "#, TimeOutUnknown=False WHERE LogID=" & id, dbFailOnError
+            End If
+        End If
+    Next v
+    LoadList
+    Exit Sub
+eh:
+    MsgBox "Could not sign out: " & Err.Description, vbExclamation
+End Sub
+
+Private Sub lstResults_MouseDown(Button As Integer, Shift As Integer, X As Single, Y As Single)
+    ListHeaderMouseDown Me.lstResults, X, Y
+End Sub
