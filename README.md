@@ -44,7 +44,8 @@ The screens are laid out for the right half of a 1920×1080 display.
   sorting and editing.
 - **Search** the daily log by name, company, truck, date and time ranges.
 - **Activity counts** for any window (default: the 06:00–06:00 site day): check-ins and
-  check-outs, unique individuals and unique companies, plus an hour-by-hour breakdown.
+  check-outs, unique individuals and unique companies, orientations done (people added to
+  the roster with an orientation date in the window), plus an hour-by-hour breakdown.
   Sign-outs with an unknown time are listed separately.
 - **Muster report** (`rptMuster`, `rptMusterSummary`). It lists everyone currently on
   site, grouped by company and crew, with each person's orientation date.

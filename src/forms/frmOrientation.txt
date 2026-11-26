@@ -1,7 +1,7 @@
 Version =21
 VersionRequired =20
 PublishOption =1
-Checksum =59597053
+Checksum =193652053
 Begin Form
     RecordSelectors = NotDefault
     ShortcutMenu = NotDefault
@@ -20,8 +20,8 @@ Begin Form
     Width =14020
     DatasheetFontHeight =11
     ItemSuffix =31
-    Right =14115
-    Bottom =13560
+    Right =24990
+    Bottom =11745
     DatasheetGridlinesColor =15263976
     RecSrcDt = Begin
         0x379aac60508de640
@@ -515,7 +515,7 @@ Begin Form
                     TabIndex =10
                     Name ="lstResults"
                     RowSourceType ="Table/Query"
-                    ColumnWidths ="0;1450;1150;3100;1550;1750;1500;1550;1600;2000"
+                    ColumnWidths ="0;1515;1530;3100;1700;2300;1700;1560;2130;3000"
                     OnDblClick ="[Event Procedure]"
                     OnMouseDown ="[Event Procedure]"
                     GUID = Begin

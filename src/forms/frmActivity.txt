@@ -1,7 +1,7 @@
 Version =21
 VersionRequired =20
 PublishOption =1
-Checksum =-874558822
+Checksum =1973642731
 Begin Form
     RecordSelectors = NotDefault
     AutoCenter = NotDefault
@@ -24,11 +24,7 @@ Begin Form
         0x3b6889c86c8de640
     End
     GUID = Begin
-        0xef4e989d4096e6418a0c2b41811ff4a5
-    End
-    NameMap = Begin
-        0x0acc0e5500000000000000000000000000000000000000000c00000005000000 ,
-        0x0000000000000000000000000000
+        0x867ab51d50a16e4fb5ebaad1b0ab7b62
     End
     Caption ="Activity Counts"
     DatasheetFontName ="Aptos"
@@ -46,6 +42,8 @@ Begin Form
     ForeThemeColorIndex =0
     AlternateBackThemeColorIndex =1
     AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    NoSaveCTIWhenDisabled =1
     NoSaveCTIWhenDisabled =1
     Begin
         Begin Label
@@ -141,7 +139,7 @@ Begin Form
             Height =14710
             Name ="Detail"
             GUID = Begin
-                0x116ce500cbd7744eb7dd9646658428f0
+                0x316af964c225b64282a2e8b9132ce649
             End
             AutoHeight =1
             AlternateBackColor =15921906
@@ -160,7 +158,7 @@ Begin Form
                     Name ="Label0"
                     Caption ="ACTIVITY COUNTS - CHECK-INS / CHECK-OUTS"
                     GUID = Begin
-                        0x9b98f6c32f464749bd1841e3f97cc021
+                        0x3b18d83451e14a45856d8db00f99f72e
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =120
@@ -178,7 +176,7 @@ Begin Form
                     Caption ="Military HHMM. DAY = 0500-1700.  NIGHT = 1700-0500 next morning (crosses midnigh"
                         "t)."
                     GUID = Begin
-                        0x45106457c39aad47874ac61681b05ac8
+                        0xb2f09a1ea954fa42a6bfe949959c7d63
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =540
@@ -195,7 +193,7 @@ Begin Form
                     Name ="Label2"
                     Caption ="FROM"
                     GUID = Begin
-                        0x9103d107baad0640aa22efdc9ca808da
+                        0x2a8813853c9d214ba96b1fdae19b6181
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =990
@@ -211,7 +209,7 @@ Begin Form
                     Name ="Label3"
                     Caption ="Date:"
                     GUID = Begin
-                        0xbba8ec5a91f4374aaa5c2417d4ca1037
+                        0xe611faf8e8c23c4dbb07da9dfd530307
                     End
                     LayoutCachedLeft =840
                     LayoutCachedTop =990
@@ -229,9 +227,8 @@ Begin Form
                     Format ="mm/dd/yyyy"
                     DefaultValue ="=Date()"
                     GUID = Begin
-                        0x15453d86cee1d34bb2422f7e426fd700
+                        0xd475be658117034e94a9191fb2e8db14
                     End
-
                     LayoutCachedLeft =1600
                     LayoutCachedTop =960
                     LayoutCachedWidth =3500
@@ -246,7 +243,7 @@ Begin Form
                     Name ="Label5"
                     Caption ="Time:"
                     GUID = Begin
-                        0x521e4ca457d3b4418660d634fb0d4268
+                        0x669543eba3ba874b9673cb7db2a9abb4
                     End
                     LayoutCachedLeft =4000
                     LayoutCachedTop =990
@@ -264,9 +261,8 @@ Begin Form
                     Name ="txtFromTime"
                     DefaultValue ="\"0000\""
                     GUID = Begin
-                        0xa38e17547bd5ea419b16c869694c43a6
+                        0xc4b51de1da94c5429232d4bb3a73bb23
                     End
-
                     LayoutCachedLeft =4760
                     LayoutCachedTop =960
                     LayoutCachedWidth =5760
@@ -282,7 +278,7 @@ Begin Form
                     Name ="Label7"
                     Caption ="TO"
                     GUID = Begin
-                        0xe81d30bdb2b5ed43965c416c1cc3efeb
+                        0xaee769076ca26e4d8a019535036eba27
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =1440
@@ -298,7 +294,7 @@ Begin Form
                     Name ="Label8"
                     Caption ="Date:"
                     GUID = Begin
-                        0x6c829cba886f5a4491441f57bc2fb4ec
+                        0x3ac585d5b91be649ac6ef8d84d5bc3a7
                     End
                     LayoutCachedLeft =840
                     LayoutCachedTop =1440
@@ -317,9 +313,8 @@ Begin Form
                     Format ="mm/dd/yyyy"
                     DefaultValue ="=Date()"
                     GUID = Begin
-                        0x1e79407c804423418159b9a14eac317a
+                        0x470155ff28d7364e8671e3b0549fb346
                     End
-
                     LayoutCachedLeft =1600
                     LayoutCachedTop =1410
                     LayoutCachedWidth =3500
@@ -334,7 +329,7 @@ Begin Form
                     Name ="Label10"
                     Caption ="Time:"
                     GUID = Begin
-                        0x200b46b2931375428a5c3e116c99ba93
+                        0xc95d1995db69fe4d9bceb45667bd80d1
                     End
                     LayoutCachedLeft =4000
                     LayoutCachedTop =1440
@@ -352,9 +347,8 @@ Begin Form
                     Name ="txtToTime"
                     DefaultValue ="\"2359\""
                     GUID = Begin
-                        0xd29234744278234fa5929367e3616176
+                        0xdbdddf34f1d0554a9db5902fe1322fff
                     End
-
                     LayoutCachedLeft =4760
                     LayoutCachedTop =1410
                     LayoutCachedWidth =5760
@@ -372,9 +366,8 @@ Begin Form
                     Caption ="COUNT"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0x45f2e193196c194489c8128f3a2361e5
+                        0x32c089fc0e049a4799b1371ab5a0ddbb
                     End
-
                     LayoutCachedLeft =120
                     LayoutCachedTop =1890
                     LayoutCachedWidth =2780
@@ -395,9 +388,8 @@ Begin Form
                     Caption ="DAY 0500-1700"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0xcc8a547477267e44b602c80182fd570d
+                        0x6c8f74a45677594fba322fffd11a5fb8
                     End
-
                     LayoutCachedLeft =2900
                     LayoutCachedTop =1890
                     LayoutCachedWidth =5560
@@ -418,9 +410,8 @@ Begin Form
                     Caption ="NIGHT 1700-0500"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0x658d8a23a89d5d4897b88d2b49e61a21
+                        0x6af419aa6c3e0b409522f680f990405f
                     End
-
                     LayoutCachedLeft =5680
                     LayoutCachedTop =1890
                     LayoutCachedWidth =8340
@@ -441,9 +432,8 @@ Begin Form
                     Caption ="TODAY 00-now"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0x001623b3e2e43c4ba3e120bcef8e1b95
+                        0xf8d1efbeffed5a47ad685934159a2b08
                     End
-
                     LayoutCachedLeft =11240
                     LayoutCachedTop =1890
                     LayoutCachedWidth =13900
@@ -464,7 +454,7 @@ Begin Form
                     Name ="Label16"
                     Caption ="Check-ins / outs (total):"
                     GUID = Begin
-                        0xa0822fcccbc74b4aa98c260156b86083
+                        0x74baf117d2789741a8bcec714bf0592d
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =2880
@@ -485,9 +475,8 @@ Begin Form
                     TabIndex =8
                     Name ="txtCheckIns"
                     GUID = Begin
-                        0x77c1ea364a585b4fa697e82e7315f80f
+                        0xf9ea1aa746d3ea4ba095082a20c452d0
                     End
-
                     LayoutCachedLeft =4400
                     LayoutCachedTop =2850
                     LayoutCachedWidth =5900
@@ -505,7 +494,7 @@ Begin Form
                     Name ="Label18"
                     Caption ="OUT"
                     GUID = Begin
-                        0x54aaca3dca5e2e43b1287b01fa37e1bd
+                        0x026a741019e4d34da22a37b27641205c
                     End
                     LayoutCachedLeft =6100
                     LayoutCachedTop =2440
@@ -526,9 +515,8 @@ Begin Form
                     TabIndex =9
                     Name ="txtCheckOuts"
                     GUID = Begin
-                        0xb516d7609ba7664cb769bc421bc1b646
+                        0x2f552538eb63e84c874cc01921790541
                     End
-
                     LayoutCachedLeft =6100
                     LayoutCachedTop =2850
                     LayoutCachedWidth =7600
@@ -545,7 +533,7 @@ Begin Form
                     Caption ="Hour-by-hour (starts at your FROM hour, runs forward through TO - crosses midnig"
                         "ht):"
                     GUID = Begin
-                        0xacf40234ce8cef48a966963ece381e49
+                        0x4800e8ed7d2b4c4c9889a329118f96d9
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =4800
@@ -566,11 +554,10 @@ Begin Form
                     RowSourceType ="Value List"
                     ColumnWidths ="7000;3200;3200"
                     GUID = Begin
-                        0xba44dc36c6f2d747867d1e24bac51ba7
+                        0x6ae06e2fe9fe494abb4a7456348cb3c6
                     End
                     HorizontalAnchor =2
                     VerticalAnchor =2
-
                     LayoutCachedLeft =120
                     LayoutCachedTop =5130
                     LayoutCachedWidth =13900
@@ -587,10 +574,9 @@ Begin Form
                     Caption ="CLOSE"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0xebef6f3e21f130438e01caca2ad36d1d
+                        0x2675b26cf66a3d47947e3532eafaa3af
                     End
                     VerticalAnchor =1
-
                     LayoutCachedLeft =120
                     LayoutCachedTop =13000
                     LayoutCachedWidth =3475
@@ -611,9 +597,8 @@ Begin Form
                     Caption ="SITE DAY 0600-0600"
                     OnClick ="[Event Procedure]"
                     GUID = Begin
-                        0x3b102932288e51449b25f42654e50e0b
+                        0x6d792dc3c07b984fa00bc115feeb91e6
                     End
-
                     LayoutCachedLeft =8460
                     LayoutCachedTop =1890
                     LayoutCachedWidth =11120
@@ -635,7 +620,7 @@ Begin Form
                     Name ="lblHdrIn"
                     Caption ="IN"
                     GUID = Begin
-                        0x2971dc488333534e858d1326d7eafe59
+                        0x05f446c7761ece4a80e350f0281636fe
                     End
                     LayoutCachedLeft =4400
                     LayoutCachedTop =2440
@@ -654,7 +639,7 @@ Begin Form
                     Name ="lblHdrAny"
                     Caption ="IN or OUT"
                     GUID = Begin
-                        0x3e67793b5676584d8078434ef181e5e4
+                        0x0ba9b6cb4b55974db4de380ae394518d
                     End
                     LayoutCachedLeft =7800
                     LayoutCachedTop =2440
@@ -672,7 +657,7 @@ Begin Form
                     Name ="lblRowInd"
                     Caption ="Individuals (each counted once):"
                     GUID = Begin
-                        0xd95db6e683c20845b95bee23298e5173
+                        0x9228789621489e4a896c0cadfa99d0ba
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =3380
@@ -694,9 +679,8 @@ Begin Form
                     TabIndex =13
                     Name ="txtIndIn"
                     GUID = Begin
-                        0x7d7332ce2093bd4c8df6064b03c89131
+                        0xd40910589730114bbc4300875db95bf5
                     End
-
                     LayoutCachedLeft =4400
                     LayoutCachedTop =3350
                     LayoutCachedWidth =5900
@@ -717,9 +701,8 @@ Begin Form
                     TabIndex =14
                     Name ="txtIndOut"
                     GUID = Begin
-                        0x3c454acfda537945946afcddda844578
+                        0xf7f3466796f2f0499975509a159a3ca9
                     End
-
                     LayoutCachedLeft =6100
                     LayoutCachedTop =3350
                     LayoutCachedWidth =7600
@@ -740,9 +723,8 @@ Begin Form
                     TabIndex =15
                     Name ="txtIndAny"
                     GUID = Begin
-                        0x59ed857b6eb83148be82fd4b99df8c7e
+                        0x7c1f9bcbff49584694e7b42382a483a5
                     End
-
                     LayoutCachedLeft =8050
                     LayoutCachedTop =3350
                     LayoutCachedWidth =9550
@@ -759,7 +741,7 @@ Begin Form
                     Name ="lblRowCo"
                     Caption ="Companies (each counted once):"
                     GUID = Begin
-                        0xc469bddcb59f0f448e0a6c9feb3d8dcc
+                        0x040dd6e70a40b145b4a1fa32ca2c1c8d
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =3880
@@ -781,9 +763,8 @@ Begin Form
                     TabIndex =16
                     Name ="txtCoIn"
                     GUID = Begin
-                        0xb639eef666f07b40970aac8df8111102
+                        0xb25c9a3192dd9d479224367a43407e1d
                     End
-
                     LayoutCachedLeft =4400
                     LayoutCachedTop =3850
                     LayoutCachedWidth =5900
@@ -804,9 +785,8 @@ Begin Form
                     TabIndex =17
                     Name ="txtCoOut"
                     GUID = Begin
-                        0xa5d3cafaa5c864439ecc1ba2d20ab46f
+                        0x7387a40e7f9fd646ba9f3468a1e97790
                     End
-
                     LayoutCachedLeft =6100
                     LayoutCachedTop =3850
                     LayoutCachedWidth =7600
@@ -827,9 +807,8 @@ Begin Form
                     TabIndex =18
                     Name ="txtCoAny"
                     GUID = Begin
-                        0x9d2ef709c21b1b4686dd2d3277b31d56
+                        0x696fab7467161843a1917d81ea3aceea
                     End
-
                     LayoutCachedLeft =8050
                     LayoutCachedTop =3850
                     LayoutCachedWidth =9550
@@ -845,12 +824,46 @@ Begin Form
                     Name ="lblWindow"
                     Caption ="Window:"
                     GUID = Begin
-                        0x32aca1194fc9984fbc423d391f0afc83
+                        0xf80420f8bfe1ed4d9abcf07fc703c101
                     End
                     LayoutCachedLeft =120
                     LayoutCachedTop =4400
                     LayoutCachedWidth =13900
                     LayoutCachedHeight =4730
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =10100
+                    Top =2880
+                    Width =2300
+                    Height =360
+                    FontSize =13
+                    FontWeight =700
+                    Name ="lblOrient"
+                    Caption ="Orientations done:"
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    TabStop = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =12400
+                    Top =2850
+                    Width =1500
+                    Height =420
+                    FontSize =16
+                    FontWeight =700
+                    TabIndex =19
+                    Name ="txtOrient"
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =10100
+                    Top =3380
+                    Width =3800
+                    Height =840
+                    Name ="lblOrientHelp"
+                    Caption ="New people added to the roster, counted by their orientation date."
                 End
             End
         End
@@ -914,6 +927,18 @@ Private Function CountDistinct(ByVal expr As String, ByVal wh As String) As Long
     rs.Close
 End Function
 
+' Orientations done = roster people whose orientation date falls in the window.
+' DateSigned is a date only, so an orientation on day D is treated as happening at
+' the window's start time on D: counted when Int(d1) <= D < d2 - (start time of day).
+' People quick-added at the gate (no orientation date yet) are not counted.
+Private Function CountOrientations(ByVal d1 As Date, ByVal d2 As Date) As Long
+    Dim t As Double
+    t = CDbl(d1) - Int(CDbl(d1))
+    CountOrientations = DCount("*", "tblAgreementLog", _
+        "DateSigned Is Not Null AND DateSigned >= " & lit(CDate(Int(CDbl(d1)))) & _
+        " AND DateSigned < " & lit(CDate(CDbl(d2) - t)))
+End Function
+
 Private Function PersonKey() As String
     ' roster person = their AgreementID; walk-in not on roster = their name
     PersonKey = "IIf(Nz(d.AgreementID,0)>0, 'A' & d.AgreementID, " & _
@@ -957,6 +982,7 @@ Private Sub DoCount()
     Me.txtCoOut = CountDistinct(CompanyKey(), wOut)
     Me.txtCoAny = CountDistinct(CompanyKey(), "(" & wIn & " OR " & wOut & ")")
     Me.txtIndAny = CountDistinct(PersonKey(), "(" & wIn & " OR " & wOut & ")")
+    Me.txtOrient = CountOrientations(d1, d2)
     Dim unk As Long
     unk = DCount("*", "tblDailyLog", "Nz(TimeOutUnknown,False)=True AND TimeIn >= " & lit(d1) & " AND TimeIn < " & lit(d2))
     Me.lblWindow.Caption = "Window: " & Format(d1, "ddd mm/dd hhnn") & "  to  " & Format(d2, "ddd mm/dd hhnn") & _
